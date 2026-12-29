@@ -8,7 +8,7 @@ I'm a fullstack software engineer on the gaming team at Entain India. Some of wh
 
 - **Route reuse.** Implemented route reuse in a shared Angular app, so players returning to a lobby get the page they left instead of waiting for it to be rebuilt. It preserves state across products, restores navigation and live content on return, and is covered by regression tests for the full leave-and-return journey.
 - **Server-side rendering.** Implemented SSR in Angular and supported it across multiple product domains that share the same frontend. Players see a complete page before the browser takes over, and each domain's code runs correctly on both the server and the client through hydration.
-- **Rescuing a legacy codebase.** I took the code behind our gaming tournaments, years of plain JavaScript and tech debt with no unit tests, and moved it to modular, zoneless, SSR-compatible Angular. It's in review now, and a teammate's early port gave it a head start.
+- **Rescuing a legacy codebase.** Migrated the code behind our gaming tournaments from years of plain JavaScript, heavy tech debt and no unit tests to modular, zoneless, SSR-compatible Angular with behaviour tests.
 - **Faster game startup.** Stopped content requests from blocking the launch screen, showed cached text first and shared duplicate requests. Games start loading about 1.5 seconds sooner.
 - **Server-side tracking.** Wrote a relay that sends a copy of each page's tracking events to the backend, while the existing browser tracking carries on unchanged. Loading it is controlled by configuration, so it can be switched on without a code change.
 
